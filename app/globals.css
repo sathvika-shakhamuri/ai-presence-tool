@@ -1,26 +1,41 @@
 @import "tailwindcss";
 
+/* AirOps color palette */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FAFAFA;
+  --foreground: #0A0A0A;
+  --airops-primary: #0D4D3D;
+  --airops-accent: #00FF7F;
+  --airops-accent-hover: #00E070;
+  --airops-text-dark: #0A0A0A;
+  --airops-text-medium: #4A5568;
+  --airops-text-light: #718096;
+  --airops-border: #E2E8F0;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-airops-primary: #0D4D3D;
+  --color-airops-accent: #00FF7F;
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* AirOps-style polka dot background – visible green dots on white */
+body.airops-dots-bg {
+  background-color: #FAFAFA !important;
+  background-image: radial-gradient(
+    circle at center,
+    rgba(13, 77, 61, 0.18) 1.5px,
+    transparent 1.5px
+  ) !important;
+  background-size: 24px 24px !important;
 }
 
 body {
-  background: var(--background);
+  background-color: #FAFAFA;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
 }
